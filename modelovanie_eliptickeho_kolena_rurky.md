@@ -1,5 +1,5 @@
 ---
-
+## 📜 Licencia a Autorstvo
 Tento dokument, ako aj v ňom popísaný technický koncept a dizajn, je chránený licenciou **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**. 
 Znamená to, že tento materiál môžete voľne zdieľať a upravovať, ale **musíte uviesť autora, nesmiete ho použiť na komerčné účely** a akékoľvek vaše úpravy musia byť šírené pod touto istou licenciou.
 
