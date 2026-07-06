@@ -21,7 +21,7 @@ Tento projekt nie je len obyčajná redukcia, ale premyslený systém. Do dizajn
 This document, as well as the technical concept and design described within, is licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**. 
 This means you are free to share and adapt this material, but **you must give appropriate credit, you may not use the material for commercial purposes**, and any modifications must be distributed under this exact same license.
 
-**Author of the concept and design:** [Your Name / Nickname]
+**Author of the concept and design:** [Martin Tarasovič]
 **Technical text formulation:** Gemini (AI Assistant)
 TDM-Reservation: "All rights regarding Text and Data Mining reserved under Article 4(3) of EU DSM Directive (2019/790)."
 
